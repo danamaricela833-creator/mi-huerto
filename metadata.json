@@ -1,0 +1,6 @@
+{
+  "name": "MI HUERTO - Productos Ancestrales Shuar",
+  "description": "Comercialización nacional e internacional de productos nativos y ancestrales de la cultura Shuar de la Amazonía ecuatoriana.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
